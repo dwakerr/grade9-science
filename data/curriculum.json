@@ -1,0 +1,547 @@
+{
+  "meta": {
+    "title": "علوم الصف الثالث المتوسط",
+    "subtitle": "الفصل الدراسي الأول — طبعة 1448 هـ",
+    "bookPages": 217,
+    "chapters": 6,
+    "lessons": 15,
+    "videos": 15,
+    "lastUpdated": "2026-12-30T10:12:15.012Z"
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "طبيعة العلم",
+      "subtitle": "الفصل الأول",
+      "range": [
+        18,
+        47
+      ],
+      "color": "#0f766e",
+      "color2": "#14b8a6",
+      "description": "أسلوب العلماء في البحث، وخطوات عمل العلم، ودور العلم والتقنية في خدمة المجتمع.",
+      "lessons": [
+        {
+          "key": "ch1-method",
+          "id": "1-1",
+          "chapterId": 1,
+          "order": 1,
+          "title": "أسلوب العلم",
+          "shortTitle": "أسلوب العلم",
+          "pages": [
+            20,
+            25
+          ],
+          "summary": [
+            "العلم طريقة لمعرفة طبيعة الأشياء تنطلق من الملاحظة ثم طرح الأسئلة والفرضيات.",
+            "الفرضية تفسير محتمل لظاهرة يمكن اختبارها بالتجربة.",
+            "الملاحظة والاستنتاج والقياس أدوات العلماء، والقياس الدقيق يحتاج وحدات وأدوات مناسبة."
+          ],
+          "videos": [
+            {
+              "n": 1,
+              "id": "xBvYma3K_jM",
+              "title": "الفيديو 1",
+              "videoTitle": "أسلوب العلم | علوم ثالث متوسط | شرح مبسّط",
+              "teacher": "فهم العلوم",
+              "duration": "7:19",
+              "durationSeconds": 439,
+              "youtubeUrl": "https://www.youtube.com/watch?v=xBvYma3K_jM",
+              "embedUrl": "https://www.youtube-nocookie.com/embed/xBvYma3K_jM?autoplay=1&rel=0"
+            }
+          ]
+        },
+        {
+          "key": "ch1-work",
+          "id": "1-2",
+          "chapterId": 1,
+          "order": 2,
+          "title": "عمل العلم",
+          "shortTitle": "عمل العلم",
+          "pages": [
+            26,
+            37
+          ],
+          "summary": [
+            "خطوات الطريقة العلمية: الملاحظة، السؤال، الفرضية، التجربة، تحليل البيانات، الاستنتاج.",
+            "التجربة المنضبطة تغيّر متغيرًا واحدًا فقط (المتغير المستقل) وتثبّت بقية العوامل.",
+            "المجموعة الضابطة تُقارن بها المجموعة التجريبية، وتُسجَّل البيانات في جداول ورسوم."
+          ],
+          "videos": [
+            {
+              "n": 1,
+              "id": "6StIQGjQ81Y",
+              "title": "الفيديو 1",
+              "videoTitle": "عمل العلم | علوم ثالث متوسط | شرح مبسّط",
+              "teacher": "فهم العلوم",
+              "duration": "9:46",
+              "durationSeconds": 586,
+              "youtubeUrl": "https://www.youtube.com/watch?v=6StIQGjQ81Y",
+              "embedUrl": "https://www.youtube-nocookie.com/embed/6StIQGjQ81Y?autoplay=1&rel=0"
+            }
+          ]
+        },
+        {
+          "key": "ch1-tech",
+          "id": "1-3",
+          "chapterId": 1,
+          "order": 3,
+          "title": "العلم والتقنية والمجتمع",
+          "shortTitle": "العلم والتقنية",
+          "pages": [
+            38,
+            41
+          ],
+          "summary": [
+            "العلم يبحث في المعرفة، والتقنية تطبيق لهذه المعرفة في أدوات تخدم الإنسان.",
+            "للعلم والتقنية فوائد ومخاطر يجب أن يوازن المجتمع بينها بأخلاقيات علمية.",
+            "الإنترنت والحواسيب والتقنية الطبية أمثلة على عولمة العلم وسرعة انتشاره."
+          ],
+          "videos": [
+            {
+              "n": 1,
+              "id": "3KvnmPausnI",
+              "title": "الفيديو 1",
+              "videoTitle": "العلم والتقنية والمجتمع | علوم ثالث متوسط | شرح مبسّط",
+              "teacher": "فهم العلوم",
+              "duration": "6:02",
+              "durationSeconds": 362,
+              "youtubeUrl": "https://www.youtube.com/watch?v=3KvnmPausnI",
+              "embedUrl": "https://www.youtube-nocookie.com/embed/3KvnmPausnI?autoplay=1&rel=0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "تغيرات الأرض",
+      "subtitle": "الفصل الثاني",
+      "range": [
+        50,
+        79
+      ],
+      "color": "#1d4ed8",
+      "color2": "#3b82f6",
+      "description": "الزلازل والبراكين وصفائح الأرض وعلاقتها ببعضها في تشكيل سطح الأرض.",
+      "lessons": [
+        {
+          "key": "ch2-earthquakes",
+          "id": "2-1",
+          "chapterId": 2,
+          "order": 1,
+          "title": "الزلازل",
+          "shortTitle": "الزلازل",
+          "pages": [
+            52,
+            60
+          ],
+          "summary": [
+            "الزلزال اهتزاز مفاجئ للأرض ينتج من تحرر الطاقة عند انتقال الصفائح.",
+            "المركز السطحي فوق المركز الباطني، والموجات الزلزالية الداخلية والسطحية تسري في الأرض.",
+            "تُقاس قوة الزلازل بمقياس ريشتر، وتُقرأ الموجات بجهاز السيزموغراف."
+          ],
+          "videos": [
+            {
+              "n": 1,
+              "id": "yhQBoMcgaIQ",
+              "title": "الفيديو 1",
+              "videoTitle": "4- شرح درس الزلازل علوم ثالث متوسط 1447",
+              "teacher": "محمد زيادة",
+              "duration": "27:04",
+              "durationSeconds": 1624,
+              "youtubeUrl": "https://www.youtube.com/watch?v=yhQBoMcgaIQ",
+              "embedUrl": "https://www.youtube-nocookie.com/embed/yhQBoMcgaIQ?autoplay=1&rel=0"
+            }
+          ]
+        },
+        {
+          "key": "ch2-volcanoes",
+          "id": "2-2",
+          "chapterId": 2,
+          "order": 2,
+          "title": "البراكين",
+          "shortTitle": "البراكين",
+          "pages": [
+            61,
+            65
+          ],
+          "summary": [
+            "البركان فتحة في القشرة تخرج منها الصهارة والغازات والرماد إلى السطح.",
+            "أجزاء البركان: المقذوفات، المدخنة، الفوهة، المخروط، حجرة الصهارة.",
+            "للبراكين آثار مدمرة وأخرى نافعة مثل تكوين التربة الخصبة والمنتجات الجيولوجية."
+          ],
+          "videos": [
+            {
+              "n": 1,
+              "id": "pTFCLymiczI",
+              "title": "الفيديو 1",
+              "videoTitle": "5- شرح درس البراكين علوم ثالث متوسط 1447",
+              "teacher": "محمد زيادة",
+              "duration": "26:51",
+              "durationSeconds": 1611,
+              "youtubeUrl": "https://www.youtube.com/watch?v=pTFCLymiczI",
+              "embedUrl": "https://www.youtube-nocookie.com/embed/pTFCLymiczI?autoplay=1&rel=0"
+            }
+          ]
+        },
+        {
+          "key": "ch2-plates",
+          "id": "2-3",
+          "chapterId": 2,
+          "order": 3,
+          "title": "الصفائح الأرضية وعلاقتها بالزلازل والبراكين",
+          "shortTitle": "الصفائح الأرضية",
+          "pages": [
+            66,
+            73
+          ],
+          "summary": [
+            "الغلاف الأرضي مقسّم إلى صفائح تتحرك فوق الغلاف المائع.",
+            "الحدود التقاربية والتباعدية والتحويلية تحدد نوع الحركة، حيث تنشأ الزلازل والبراكين.",
+            "تتحرك الصفائح ببطء شديد عبر ملايين السنين فتتغير مواقع القارات."
+          ],
+          "videos": [
+            {
+              "n": 1,
+              "id": "njH1Z2kR05c",
+              "title": "الفيديو 1",
+              "videoTitle": "الصفائح الأرضية وعلاقتها بالزلازل والبراكين | علوم ثالث متوسط | شرح مبسّط",
+              "teacher": "فهم العلوم",
+              "duration": "9:07",
+              "durationSeconds": 547,
+              "youtubeUrl": "https://www.youtube.com/watch?v=njH1Z2kR05c",
+              "embedUrl": "https://www.youtube-nocookie.com/embed/njH1Z2kR05c?autoplay=1&rel=0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "أنشطة وعمليات في الخلية",
+      "subtitle": "الفصل الثالث",
+      "range": [
+        86,
+        117
+      ],
+      "color": "#15803d",
+      "color2": "#22c55e",
+      "description": "عمليات الخلية الحيوية: النقل والتنفس والتخليق، ثم انقسام الخلية وتكاثرها.",
+      "lessons": [
+        {
+          "key": "ch3-cell",
+          "id": "3-1",
+          "chapterId": 3,
+          "order": 1,
+          "title": "أنشطة في الخلية",
+          "shortTitle": "أنشطة في الخلية",
+          "pages": [
+            88,
+            98
+          ],
+          "summary": [
+            "الانتشار والخاصية الأسموزية نقل المواد عبر الغشاء دون طاقة، والنقل النشط يحتاج طاقة.",
+            "التخمر والتنفس الخلوي طريقتان لإنتاج الطاقة من الغذاء؛ التنفس يحتاج الأكسجين.",
+            "البناء الضوئي يحوّل طاقة الشمس وثاني أكسيد الكربون والماء إلى غذاء."
+          ],
+          "videos": [
+            {
+              "n": 1,
+              "id": "6-wzbu5Gq4o",
+              "title": "الفيديو 1",
+              "videoTitle": "7- شرح درس أنشطة في الخلية علوم ثالث متوسط 1447",
+              "teacher": "محمد زيادة",
+              "duration": "22:04",
+              "durationSeconds": 1324,
+              "youtubeUrl": "https://www.youtube.com/watch?v=6-wzbu5Gq4o",
+              "embedUrl": "https://www.youtube-nocookie.com/embed/6-wzbu5Gq4o?autoplay=1&rel=0"
+            }
+          ]
+        },
+        {
+          "key": "ch3-division",
+          "id": "3-2",
+          "chapterId": 3,
+          "order": 2,
+          "title": "انقسام الخلية وتكاثرها",
+          "shortTitle": "انقسام الخلية",
+          "pages": [
+            99,
+            111
+          ],
+          "summary": [
+            "دورة الخلية تشمل الطور البيني ثم الانقسام المتساوي وما يتبعه.",
+            "الانقسام المتساوي يحفظ عدد الكروموسومات، والانقسام المنصف يخفضها إلى النصف وينتج الأمشاج.",
+            "التكاثر اللاجنسي ينتج نسخًا مطابقة، والتكاثر الجنسي يزيد التنوع الوراثي."
+          ],
+          "videos": [
+            {
+              "n": 1,
+              "id": "J9BQCZFeWFQ",
+              "title": "الفيديو 1",
+              "videoTitle": "انقسام الخلية وتكاثرها | علوم ثالث متوسط | شرح مبسّط",
+              "teacher": "فهم العلوم",
+              "duration": "9:47",
+              "durationSeconds": 587,
+              "youtubeUrl": "https://www.youtube.com/watch?v=J9BQCZFeWFQ",
+              "embedUrl": "https://www.youtube-nocookie.com/embed/J9BQCZFeWFQ?autoplay=1&rel=0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "الوراثة",
+      "subtitle": "الفصل الرابع",
+      "range": [
+        120,
+        143
+      ],
+      "color": "#7c3aed",
+      "color2": "#a855f7",
+      "description": "مادة الوراثة DNA وعلم الوراثة وقوانين مندل وتوارث الصفات.",
+      "lessons": [
+        {
+          "key": "ch4-dna",
+          "id": "4-1",
+          "chapterId": 4,
+          "order": 1,
+          "title": "مادة الوراثة DNA",
+          "shortTitle": "مادة الوراثة",
+          "pages": [
+            122,
+            127
+          ],
+          "summary": [
+            "DNA جزيء مزدوج اللولب تتكون سلمه من قواعد نيتروجينية وسكر وفوسفات.",
+            "الجين قطعة من DNA تحمل تعليمات إنتاج بروتين واحد أو أكثر، وتجمعه الكروموسومات.",
+            "تضاعف DNA يضمن نقل التعليمات الوراثية كاملة إلى الخلايا الجديدة."
+          ],
+          "videos": [
+            {
+              "n": 1,
+              "id": "UblvZgfMnNA",
+              "title": "الفيديو 1",
+              "videoTitle": "مادة الوراثة DNA | علوم ثالث متوسط | شرح مبسّط",
+              "teacher": "فهم العلوم",
+              "duration": "8:37",
+              "durationSeconds": 517,
+              "youtubeUrl": "https://www.youtube.com/watch?v=UblvZgfMnNA",
+              "embedUrl": "https://www.youtube-nocookie.com/embed/UblvZgfMnNA?autoplay=1&rel=0"
+            }
+          ]
+        },
+        {
+          "key": "ch4-genetics",
+          "id": "4-2",
+          "chapterId": 4,
+          "order": 2,
+          "title": "علم الوراثة",
+          "shortTitle": "علم الوراثة",
+          "pages": [
+            128,
+            135
+          ],
+          "summary": [
+            "مندل أول من وضع قوانين الوراثة بعد تجاربه على نبات البازلاء.",
+            "الطراز الجيني هو التركيب الوراثي، والطراز الشكلي هو الصفة الظاهرة.",
+            "مربع بانت يحسب احتمال ظهور الصفات في الأبناء."
+          ],
+          "videos": [
+            {
+              "n": 1,
+              "id": "D_ZY8VuumiE",
+              "title": "الفيديو 1",
+              "videoTitle": "علم الوراثة | علوم ثالث متوسط | شرح مبسّط",
+              "teacher": "فهم العلوم",
+              "duration": "9:16",
+              "durationSeconds": 556,
+              "youtubeUrl": "https://www.youtube.com/watch?v=D_ZY8VuumiE",
+              "embedUrl": "https://www.youtube-nocookie.com/embed/D_ZY8VuumiE?autoplay=1&rel=0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "تركيب الذرة",
+      "subtitle": "الفصل الخامس",
+      "range": [
+        148,
+        173
+      ],
+      "color": "#b45309",
+      "color2": "#f59e0b",
+      "description": "تطور نماذج الذرة، وتركيب النواة، والعناصر والنظائر.",
+      "lessons": [
+        {
+          "key": "ch5-models",
+          "id": "5-1",
+          "chapterId": 5,
+          "order": 1,
+          "title": "نماذج الذرة",
+          "shortTitle": "نماذج الذرة",
+          "pages": [
+            150,
+            158
+          ],
+          "summary": [
+            "تطورت نماذج الذرة من دالتون إلى طومسون وريذرفورد وبور ثم النموذج الإلكتروني الحديث.",
+            "للذرة نواة موجبة وإلكترونات سالبة تدور حولها في سحابة إلكترونية.",
+            "عدد البروتونات هو العدد الذري، ويميّز كل عنصر."
+          ],
+          "videos": [
+            {
+              "n": 1,
+              "id": "-gj91_Lq5Hs",
+              "title": "الفيديو 1",
+              "videoTitle": "نماذج الذرة | علوم ثالث متوسط | شرح مبسّط",
+              "teacher": "فهم العلوم",
+              "duration": "10:08",
+              "durationSeconds": 608,
+              "youtubeUrl": "https://www.youtube.com/watch?v=-gj91_Lq5Hs",
+              "embedUrl": "https://www.youtube-nocookie.com/embed/-gj91_Lq5Hs?autoplay=1&rel=0"
+            }
+          ]
+        },
+        {
+          "key": "ch5-nucleus",
+          "id": "5-2",
+          "chapterId": 5,
+          "order": 2,
+          "title": "النواة",
+          "shortTitle": "النواة",
+          "pages": [
+            159,
+            167
+          ],
+          "summary": [
+            "النواة تحتوي البروتونات والنيوترونات، وعددها مجتمعًا هو العدد الكتلي.",
+            "النظائر ذرات للعنصر نفسه تختلف في عدد النيوترونات.",
+            "بعض النوى غير المستقرة تجعل العنصر مشعًا، فتتحلل وتطلق إشعاعًا."
+          ],
+          "videos": [
+            {
+              "n": 1,
+              "id": "bbXAVmmLizU",
+              "title": "الفيديو 1",
+              "videoTitle": "12- شرح درس النواة علوم ثالث متوسط 1447",
+              "teacher": "محمد زيادة",
+              "duration": "28:38",
+              "durationSeconds": 1718,
+              "youtubeUrl": "https://www.youtube.com/watch?v=bbXAVmmLizU",
+              "embedUrl": "https://www.youtube-nocookie.com/embed/bbXAVmmLizU?autoplay=1&rel=0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "الجدول الدوري",
+      "subtitle": "الفصل السادس",
+      "range": [
+        176,
+        207
+      ],
+      "color": "#0e7490",
+      "color2": "#06b6d4",
+      "description": "مقدمة في الجدول الدوري، والعناصر الممثلة، والعناصر الانتقالية وخصائصها.",
+      "lessons": [
+        {
+          "key": "ch6-intro",
+          "id": "6-1",
+          "chapterId": 6,
+          "order": 1,
+          "title": "مقدمة في الجدول الدوري",
+          "shortTitle": "مقدمة الجدول الدوري",
+          "pages": [
+            178,
+            184
+          ],
+          "summary": [
+            "رُتّبت العناصر في الجدول الدوري حسب العدد الذري وتشابه الخصائص.",
+            "الدورة صف أفقي، والمجموعة عمود رأسي له خصائص متشابهة.",
+            "الفلزات واللافلزات وأشباه الفلزات أقسام الجدول الدوري الرئيسة."
+          ],
+          "videos": [
+            {
+              "n": 1,
+              "id": "821MAPlJnro",
+              "title": "الفيديو 1",
+              "videoTitle": "مقدمة في الجدول الدوري | علوم ثالث متوسط | شرح مبسّط",
+              "teacher": "فهم العلوم",
+              "duration": "8:01",
+              "durationSeconds": 481,
+              "youtubeUrl": "https://www.youtube.com/watch?v=821MAPlJnro",
+              "embedUrl": "https://www.youtube-nocookie.com/embed/821MAPlJnro?autoplay=1&rel=0"
+            }
+          ]
+        },
+        {
+          "key": "ch6-representative",
+          "id": "6-2",
+          "chapterId": 6,
+          "order": 2,
+          "title": "العناصر الممثلة",
+          "shortTitle": "العناصر الممثلة",
+          "pages": [
+            185,
+            191
+          ],
+          "summary": [
+            "العناصر الممثلة تقع في المجموعات 1 إلى 2 و13 إلى 18.",
+            "الفلزات القلوية شديدة التفاعل، والفلزات القلوية الأرضية أقل منها.",
+            "الهالوجينات لافلزات نشطة، والغازات النبيلة خاملة كيميائيًا."
+          ],
+          "videos": [
+            {
+              "n": 1,
+              "id": "cBRrFTci8-w",
+              "title": "الفيديو 1",
+              "videoTitle": "العناصر الممثلة | علوم ثالث متوسط | شرح مبسّط",
+              "teacher": "فهم العلوم",
+              "duration": "7:58",
+              "durationSeconds": 478,
+              "youtubeUrl": "https://www.youtube.com/watch?v=cBRrFTci8-w",
+              "embedUrl": "https://www.youtube-nocookie.com/embed/cBRrFTci8-w?autoplay=1&rel=0"
+            }
+          ]
+        },
+        {
+          "key": "ch6-transition",
+          "id": "6-3",
+          "chapterId": 6,
+          "order": 3,
+          "title": "العناصر الانتقالية",
+          "shortTitle": "العناصر الانتقالية",
+          "pages": [
+            192,
+            197
+          ],
+          "summary": [
+            "العناصر الانتقالية تقع في المجموعات 3 إلى 12 من الجدول الدوري.",
+            "معظمها فلزات صلبة لامعة جيدة التوصيل للكهرباء والحرارة.",
+            "تُكوّن مركبات ملوّنة وتستعمل في صناعة السبائك والمحفزات."
+          ],
+          "videos": [
+            {
+              "n": 1,
+              "id": "MLU3r1wjmog",
+              "title": "الفيديو 1",
+              "videoTitle": "العناصر الانتقالية | علوم ثالث متوسط | شرح مبسّط",
+              "teacher": "فهم العلوم",
+              "duration": "8:49",
+              "durationSeconds": 529,
+              "youtubeUrl": "https://www.youtube.com/watch?v=MLU3r1wjmog",
+              "embedUrl": "https://www.youtube-nocookie.com/embed/MLU3r1wjmog?autoplay=1&rel=0"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

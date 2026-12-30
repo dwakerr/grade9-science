@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>علوم ٣ متوسط · الفصل الدراسي الأول</title>
+  <meta name="description" content="تطبيق دراسة علوم الصف الثالث المتوسط للفصل الدراسي الأول: فيديوهات الدروس، الكتاب المدرسي كاملًا، بنك أسئلة شامل، ومنشئ اختبارات مرن.">
+  <meta name="theme-color" content="#0e1e29">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preload" href="fonts/Almarai-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/Almarai-Bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div id="app" class="app">
+    <header class="topbar" id="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="#/" aria-label="علوم ٣ متوسط — الصفحة الرئيسية">
+          <span class="brand-mark" aria-hidden="true">ع</span>
+          <span class="brand-text">
+            <strong>علوم <span>٣ متوسط</span></strong>
+            <small>الفصل الدراسي الأول</small>
+          </span>
+        </a>
+
+        <nav class="main-nav" id="mainNav" aria-label="التنقل الرئيسي">
+          <a class="nav-link" href="#/" data-nav="home">الرئيسية</a>
+          <a class="nav-link" href="#/videos" data-nav="videos">الدروس والفيديوهات</a>
+          <a class="nav-link" href="#/book" data-nav="book">الكتاب المدرسي</a>
+          <a class="nav-link" href="#/bank" data-nav="bank">بنك الأسئلة</a>
+          <a class="nav-link" href="#/exams" data-nav="exams">الاختبارات</a>
+          <a class="nav-link" href="#/rules" data-nav="rules">ملخصات العلوم</a>
+          <a class="nav-link" href="#/progress" data-nav="progress">تقدمي</a>
+        </nav>
+
+        <div class="topbar-side">
+          <a class="exam-pill" id="examPill" href="#/exam" hidden>
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span id="examPillText">اختبار جارٍ</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="main" id="main" tabindex="-1">
+      <div id="view" class="view" aria-live="polite">
+        <div class="boot-screen">
+          <div class="spinner spinner-lg" aria-hidden="true"></div>
+          <p>جارٍ تجهيز المحتوى…</p>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <div id="modalRoot"></div>
+  <div id="toastWrap" class="toast-wrap" aria-live="assertive" aria-atomic="false"></div>
+
+  <noscript>
+    <div class="noscript">يحتاج هذا التطبيق إلى تفعيل JavaScript لعرض الدروس والكتاب والاختبارات.</div>
+  </noscript>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
